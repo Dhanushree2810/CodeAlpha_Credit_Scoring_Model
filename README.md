@@ -36,9 +36,6 @@ Random Forest:
 2. Run the application: streamlit run app.py
 
 ## Author
-Dhanushree
+Dhanushree Arangaswamy
 
-GitHub: https://github.com/Dhanushree2810
 
-## Acknowledgement
-Completed as part of the CodeAlpha Internship Program.
