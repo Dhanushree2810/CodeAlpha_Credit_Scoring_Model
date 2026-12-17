@@ -1,5 +1,12 @@
 ﻿# 💳 Credit Scoring Model
 
+ ## 🚀 Live Demo
+
+Try the deployed Credit Scoring Model here:
+
+[Credit Risk Analysis Dashboard](https://codealphacreditscoringmodel-tvz3zrlhvzp5flhgvqrj47.streamlit.app/)
+
+
 ### Machine Learning Based Credit Risk Analysis and Loan Default Prediction
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
